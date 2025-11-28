@@ -1,0 +1,111 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Times New Roman", serif;
+    background: #f2f6ff;   /* soft background color behind the box */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.container {
+    width: 80%;
+    max-width: 1100px;
+    margin: 40px auto;       /* centers the whole box */
+    border: 3px solid #000;
+    box-sizing: border-box;
+    background: white;
+}
+
+.header {
+    text-align: center;
+    padding: 20px 0;
+    background: #e6f0ff;
+    border-bottom: 1px solid #000;
+}
+
+.header p {
+    margin: 0;
+    font-size: 18px;
+    color: #003399;
+}
+
+.main-section {
+    display: flex;
+    width: 100%;
+    background: #337ab7;
+    color: white;
+}
+
+.sidebar {
+    width: 10%;
+    background: #99d6ff;
+    padding: 30px 10px;
+    border-right: 1px solid #000;
+    text-align: left;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #000;
+}
+
+.content {
+    width: 82%;
+    padding: 35px 40px;
+    text-align: center;
+}
+
+.greeting {
+    margin: 0 0 10px 0;
+    font-size: 16px;
+}
+
+h1 {
+    margin: 5px 0;
+    font-size: 32px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+h3 {
+    margin-top: 0;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.description {
+    margin: 35px 0 10px 0;
+    font-size: 16px;
+}
+
+.quote-label {
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+.quote {
+    margin-top: 5px;
+    font-size: 16px;
+    font-style: italic;
+}
+
+.footer {
+    background: #e6f0ff;
+    padding: 25px 0;
+    text-align: center;
+    border-top: 1px solid #000;
+    font-size: 14px;
+    color: #003399;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.sidebar a:hover {
+    text-decoration: underline;
+}
